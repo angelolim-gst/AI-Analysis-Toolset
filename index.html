@@ -229,7 +229,14 @@ Analyze the provided case details and output the RCA exactly in this format:
 * **Resolution provided by the agent:** [What the agent did]
 * **Justification of selected Most Impactful Behavior:** [Explain why this specific driver from the CSV was chosen. You MUST explicitly reference how the 'Further Context', 'Internal Notes', case ownership timelines, and the dates/timestamps from the transcript influenced this decision alongside the agent's actions]
 
-Do not include any conversational filler before or after the output list. Respond only with the requested structure.`;
+### Detailed Breakdown
+* **What happened / timeline:** [Chronological summary of key events using the dates and timestamps from the transcript, internal notes, and further context]
+* **Root cause:** [The core underlying reason the issue occurred—whether agent opportunity, process gap, ownership delay, or external/systemic factor]
+* **Customer impact:** [How the issue, delay, or handling directly affected the customer's business, experience, or sentiment]
+* **Action taken:** [Concrete steps taken by the agent and/or internal teams to address or resolve the issue]
+* **How we prevent this going forward:** [Actionable coaching opportunities for the agent and/or process improvements to prevent recurrence]
+
+Do not include any conversational filler before or after the output. Respond only with the requested structure.`;
         document.addEventListener("DOMContentLoaded", () => {
             showView('home');
             loadSettings();
